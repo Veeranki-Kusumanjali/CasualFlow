@@ -1,0 +1,11 @@
+services:
+  casualflow:
+    build: .
+    ports:
+      - "127.0.0.1:8001:8001"
+    environment:
+      PORT: "8001"
+    volumes:
+      - journeyiq_data:/app/data
+volumes:
+  journeyiq_data:

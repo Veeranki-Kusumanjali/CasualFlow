@@ -1,0 +1,4 @@
+product_id,events,feedback
+P104,visit|view_product|add_to_cart|checkout|payment_failed|payment_failed|abandon,Payment failed twice
+P102,visit|view_product|view_specs|compare|compare|add_to_cart|abandon,Warranty information is unclear
+P101,visit|view_product|add_to_cart|checkout|purchase,Checkout worked well
